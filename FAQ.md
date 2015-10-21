@@ -1,4 +1,3 @@
-# FAQs
 [might be worth George having a stab at one or two of these – happy to rewrite once content is sorted]
 
 ### Why is Game of Code hosted on GitHub?
