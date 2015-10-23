@@ -20,13 +20,11 @@ The competition works in three phases:
 
 The initial judging process will then take place.
 
-2) If your idea is selected you’ll be given an additional 4 weeks to develop a working prototype of the app. At this stage The Hut Group will upload additional assets such as logos, fonts and images to the repository to help you complete your app to a high level.
+2) If your idea is selected you’ll be given an additional 4 weeks to develop a working prototype of the app. At this stage The Hut Group will upload additional assets such as logos, fonts and images to another repository to help you complete your app to a high level.
 
 The secondary round of judging will then take place.
 
 3) The fifteen best entries will go through to the grand final, to be held in London on [DATE]. The overall winner of the £100,000 prize will be announced on the night.
-
-[note: need to confirm the exact amount of phases before confirming]
 
 ### KEY DATES:
 
