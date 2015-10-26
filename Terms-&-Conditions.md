@@ -1,3 +1,5 @@
+## In a Nutshell
+
 * The Competition will open on XX October 2015 and close on 29th February 2016 (“the Competition”)
 * The Competition is open anyone aged 18 or over
 * You have to register to enter
