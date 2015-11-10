@@ -1,12 +1,5 @@
 ## In a Nutshell
 
-10th November 2015: Game of Code open for first round entries
-31st January 2016: Closing date for first round of entries
-19th February 2016: Successful teams notified
-25th March 2016: Closing date for second round entries
-1st April 2016: Teams notified of results. Final fifteen announced
-TBD April 2016: Grand final in London. Winner announced
-
 * The Competition will open on 10th November 2015 and close on 1st April 2016 (“the Competition”)
 * The Competition is open anyone aged 18 or over
 * You have to register to enter
