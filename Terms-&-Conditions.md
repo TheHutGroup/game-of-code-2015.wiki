@@ -1,6 +1,13 @@
 ## In a Nutshell
 
-* The Competition will open on XX October 2015 and close on 29th February 2016 (“the Competition”)
+10th November 2015: Game of Code open for first round entries
+31st January 2016: Closing date for first round of entries
+19th February 2016: Successful teams notified
+25th March 2016: Closing date for second round entries
+1st April 2016: Teams notified of results. Final fifteen announced
+TBD April 2016: Grand final in London. Winner announced
+
+* The Competition will open on 10th November 2015 and close on 1st April 2016 (“the Competition”)
 * The Competition is open anyone aged 18 or over
 * You have to register to enter
 * You must register as a team. The team can consist of between 1 and 5 people
@@ -15,7 +22,7 @@ There is no cost to enter, no purchase required, but you will need to set up a f
 ## Competition Rules, Terms and Conditions
 
 ### Term
-The Competition entry period commences on October 22, 2015 and continues until the 29th February, 2016. The Promoter reserves the right to cancel the Competition at any time at its sole discretion.
+The Competition entry period commences on November 10, 2015 and continues until April 1, 2016. The Promoter reserves the right to cancel the Competition at any time at its sole discretion.
 
 ### Who can participate?
 Each entrant to the Competition (“Participant”) must be at least 18 years old. Participants are welcomed either as individuals or as teams made up of up to five persons. In the case of teams, one person must be designated as the team leader and will be solely responsible for receiving communications from, and communicating with, the Promoter. Awarded prize will be distributed among the Participants according to the instructions of the team leader. We recommend teams determine ahead of time how prize, if any, would be shared among team members.
@@ -61,9 +68,9 @@ At the conclusion of the second stage the Nominating Committee will determine a 
 
 Qualified entries will be reviewed, considered and judged by a panel of the Nominating Committee. We reserve the right to use qualified external and independent judges when making this decision. Participants shall reasonably cooperate with the judges in any verification activities. Application of judging criteria to eligible Competition entries in the Competition shall be at the judges’ reasonable discretion and, as to elements of the judging criteria involving matters of subjectivity, at the judges’ sole discretion.
 
-In order for the Promoter to judge and verify the submitted application, each Participant will be required to grant to the Promoter (including its affiliates and subsidiaries, employees, agents, and contractors), and any testing partners, an irrevocable, perpetual, royalty free, fully paid up, worldwide exclusive license under the Participants’ copyrights, patents or other intellectual property rights to use, review, assess, test and otherwise assess the functionality of their submision and all their content in connection with this Competition. In addition, Participants waive on an irrevocable basis all moral rights in the submissions and all their content. The Promoter shall be free to use the residuals resulting from access to, or work with, the Participants’ applications, for any purpose, in any and all media, now known or hereinafter developed in any territory, in perpetuity. The term “residuals” means information in intangible form, which is retained in memory by persons who have had access to the submissions, including ideas, concepts, know-how, or techniques contained therein. The Promoter shall not have any obligation to limit or restrict the assignment of such persons or to pay royalties for any work resulting from the use of residuals.
+In order for the Promoter to judge and verify the submitted application, each Participant will be required to grant to the Promoter (including its affiliates and subsidiaries, employees, agents, and contractors), and any testing partners, an irrevocable, perpetual, royalty free, fully paid up, worldwide exclusive license under the Participants’ copyrights, patents or other intellectual property rights to use, review, assess, test and otherwise assess the functionality of their submission and all their content in connection with this Competition. In addition, Participants waive on an irrevocable basis all moral rights in the submissions and all their content. The Promoter shall be free to use the residuals resulting from access to, or work with, the Participants’ applications, for any purpose, in any and all media, now known or hereinafter developed in any territory, in perpetuity. The term “residuals” means information in intangible form, which is retained in memory by persons who have had access to the submissions, including ideas, concepts, know-how, or techniques contained therein. The Promoter shall not have any obligation to limit or restrict the assignment of such persons or to pay royalties for any work resulting from the use of residuals.
 
-After meeting the conditions for winning the Prize and being verified by the Competition judges, as a condition to receiving the Prize, the winning Participant or team of Participants grants the Promoter (including its affiliates and subsidiaries, employees, agents, and contractors), an irrevocable, perpetual, royalty free, fully paid up, worldwide exclusive license under the Participants’ copyrights, patents or other intellectual property rights in the winning application (“Winning App”) to reproduce, distribute, display, and create derivative works from the Winning App and also to make, have made, use, sell, offer for sale, and import products that would otherwise infringe the Winning App. Except as encompassed in the concept of “have made”, this license will not include the right to grant further licenses or sublicenses.
+After meeting the conditions for winning the Prize and being verified by the Competition judges, as a condition to receiving the Prize, the winning Participant or team of Participants grants the Promoter (including its affiliates and subsidiaries, employees, agents, and contractors), an irrevocable, perpetual, royalty free, fully paid up, worldwide exclusive license under the Participants’ copyrights, patents or other intellectual property rights in the winning application (“Winning App”) to reproduce, distribute, display, and create derivative works from the Winning App and also to make, have made, use, sell, offer for sale, and import products that would otherwise infringe the Winning App. Except as encompassed in the concept of “have made”, this license will not include the right to grant further licenses or sub-licenses.
 
 Once the Winning App is verified by the judges and the license is agreed, the Promoter will award the Prize to the winning Participant or team of Participants. The description and proof of concept of the Winning App, but not the source code, will be published on the Site along with the names of the Participant or team of Participants which won the Prize.
 
