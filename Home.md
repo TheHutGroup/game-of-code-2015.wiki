@@ -16,7 +16,7 @@ You can enter as an individual or as part of a team of up to five (just make sur
 ### THE DELIVERABLES:
 The competition works in three phases:
 
-1) Submit your idea to The Hut Group panel by completing the presentation template and uploading before [DATE]. You can find the presentation template in the group of assets.
+1) Submit your idea to The Hut Group panel by forking this Github repo, completing the presentation template and committing back to your fork before 31st January 2016. You can find the presentation template in this Github repo.
 
 The initial judging process will then take place.
 
@@ -24,16 +24,16 @@ The initial judging process will then take place.
 
 The secondary round of judging will then take place.
 
-3) The fifteen best entries will go through to the grand final, to be held in London on [DATE]. The overall winner of the £100,000 prize will be announced on the night.
+3) The fifteen best entries will go through to the grand final, to be held in London in April 2016. The overall winner of the £100,000 prize will be announced on the night.
 
 ### KEY DATES:
 
-23rd October 2015: Game of Code open for first round entries
-[DATE]: Closing date for first round of entries
-[DATE]: Successful teams notified
-[DATE]: Closing date for second round entries
-[DATE]: Teams notified of results. Final fifteen announced
-[DATE]: Grand final in London. Winner announced
+10th November 2015: Game of Code open for first round entries
+31st January 2016: Closing date for first round of entries
+19th February 2016: Successful teams notified
+25th March 2016: Closing date for second round entries
+1st April 2016: Teams notified of results. Final fifteen announced
+TBD April 2016: Grand final in London. Winner announced
 
 ### REGISTRATION:
 
