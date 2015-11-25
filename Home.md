@@ -28,7 +28,7 @@ The secondary round of judging will then take place.
 
 ### KEY DATES:
 
-**26th November 2015**: Game of Code open for first round entries    
+**2nd December 2015**: Game of Code open for first round entries    
 **31st January 2016**: Closing date for first round of entries    
 **15th February 2016**: Successful teams notified    
 **27th March 2016**: Closing date for second round entries    
