@@ -20,7 +20,7 @@ The competition works in three phases:
 
 The initial judging process will then take place.
 
-2) If your idea is selected you’ll be given an additional 4 weeks to develop a working prototype of the app. At this stage The Hut Group will upload additional assets such as logos, fonts and images to another repository to help you complete your app to a high level.
+2) If your idea is selected you’ll be given an additional 6 weeks to develop a working prototype of the app. At this stage The Hut Group will upload additional assets such as logos, fonts and images to another repository to help you complete your app to a high level.
 
 The secondary round of judging will then take place.
 
@@ -28,12 +28,12 @@ The secondary round of judging will then take place.
 
 ### KEY DATES:
 
-26th November 2015: Game of Code open for first round entries    
-31st January 2016: Closing date for first round of entries    
-15th February 2016: Successful teams notified    
-27th March 2016: Closing date for second round entries    
-1st April 2016: Teams notified of results. Final fifteen announced    
-April 2016: Grand final in London. Winner announced    
+**26th November 2015**: Game of Code open for first round entries    
+**31st January 2016**: Closing date for first round of entries    
+**15th February 2016**: Successful teams notified    
+**27th March 2016**: Closing date for second round entries    
+**1st April 2016**: Teams notified of results. Final fifteen announced    
+**April 2016**: Grand final in London. Winner announced    
 
 ### REGISTRATION:
 
