@@ -30,10 +30,12 @@ The secondary round of judging will then take place.
 
 **2nd December 2015**: Game of Code open for first round entries    
 **31st January 2016**: Closing date for first round of entries    
-**15th February 2016**: Successful teams notified    
+**15th February 2016**: Successful teams notified to build app    
 **27th March 2016**: Closing date for second round entries    
-**1st April 2016**: Teams notified of results. Final fifteen announced    
-**April 2016**: Grand final in London. Winner announced    
+**30th March 2016**: Public vote starts
+**10th April 2016**: Public vote ends
+**11th April 2016**: Top teams from public vote invited to Grand Final    
+**Late April 2016**: Grand final in London. Winner announced    
 
 ### REGISTRATION:
 
