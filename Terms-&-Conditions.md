@@ -1,7 +1,7 @@
 ## In a Nutshell
 
 * The Competition will open on 10th November 2015 and close on 1st April 2016 (“the Competition”)
-* The Competition is open anyone aged 18 or over
+* The Competition is open anyone aged 18 or over who is domiciled in the United Kingdom (excluding Northern Ireland) for the duration the Competition
 * You have to register to enter
 * You must register as a team. The team can consist of between 1 and 5 people
 * Once you register and agree to these rules, you will have access to the Competition details such as data insights from some of our brands
@@ -18,7 +18,7 @@ There is no cost to enter, no purchase required, but you will need to set up a f
 The Competition entry period commences on November 10, 2015 and continues until April 1, 2016. The Promoter reserves the right to cancel the Competition at any time at its sole discretion.
 
 ### Who can participate?
-Each entrant to the Competition (“Participant”) must be at least 18 years old. Participants are welcomed either as individuals or as teams made up of up to five persons. In the case of teams, one person must be designated as the team leader and will be solely responsible for receiving communications from, and communicating with, the Promoter. Awarded prize will be distributed among the Participants according to the instructions of the team leader. We recommend teams determine ahead of time how prize, if any, would be shared among team members.
+Each entrant to the Competition (“Participant”) must be at least 18 years old and must be domiciled in the United Kingdom (excluding Northern Ireland) for the duration of the Competition. Participants are welcomed either as individuals or as teams made up of up to five persons. In the case of teams, one person must be designated as the team leader and will be solely responsible for receiving communications from, and communicating with, the Promoter. Awarded prize will be distributed among the Participants according to the instructions of the team leader. We recommend teams determine ahead of time how prize, if any, would be shared among team members.
 
 It is the sole responsibility of each Participant to review, understand and abide by their employer’s or academic institution’s policies regarding eligibility to participate in the Competition. If a Participant is found to be in violation of their school’s or employer’s policies, they will be disqualified from entering the Competition and being awarded or retaining any Prize. The Promoter disclaims any and all liability or responsibility for disputes arising between a student and/or employee and their school and/or employer related to this Competition.
 
@@ -34,10 +34,10 @@ Upon registration, Participants must fork the game-of-code-2015 Github repositor
 
 Ideas submitted as part of their initial entry will not be made public during the first stage of the Competition. All final, submitted applications become the property of the Promoter.on the decision to qualify a submission for the prize.
 
-To prevent certain inferences being drawn about the Promoter’s customer base, any data made available has been deliberately perturbed in one or more of the following ways: modifying dates; modifying country codes; and deleting purchases.
+To prevent certain inferences being drawn about the Promoter’s customer base, any data made available (“Competition Data”) has been deliberately perturbed in one or more of the following ways: modifying dates; modifying country codes; and deleting purchases.
 
 To qualify for the Prize, each Participant or team of Participants must submit an initial concept before the end of the first stage of the Competition, using the template provided through the Contest website.
-In stage two, qualifying concepts will become part of shortlist of 100 submissions. Participants which submit concepts which are shortlisted will be contacted. Shortlisted concepts will be made public on the Contest website. All Participants, whose concepts are shortlisted, will have approximately four weeks to develop a working prototype of their application and submit all entry code through Github.
+In stage two, qualifying concepts will become part of shortlist of 100 submissions. Participants which submit concepts which are shortlisted will be contacted. Shortlisted concepts will be made public on the Contest website. All Participants, whose concepts are shortlisted, will have approximately six weeks to develop a working prototype of their application and submit all entry code through Github. Notwithstanding this, any Competition Data made available by the Promoter is confidential and shall only be used by the Participants for the purposes of entering the Competition.  At all times the Participant shall keep all Competition Data private and confidential and shall treat and safeguard such Competition Data as private and confidential. 
 
 In stage three of the Competition, evidence of the working prototypes (proof of concept) in image or video form must submitted to the Promoter for review. This evidence will then be made available for a public vote (“the Public Vote”). The final shortlist will be approximately half the initial number of shortlisted entries, as determined by which entries receive the most votes in the public vote (“the Final Shortlist”). Entrants will be responsible for driving public votes through sharing links to their proof of concept on the Competition website.
 
@@ -65,7 +65,9 @@ In order for the Promoter to judge and verify the submitted application, each Pa
 
 After meeting the conditions for winning the Prize and being verified by the Competition judges, as a condition to receiving the Prize, the winning Participant or team of Participants grants the Promoter (including its affiliates and subsidiaries, employees, agents, and contractors), an irrevocable, perpetual, royalty free, fully paid up, worldwide exclusive license under the Participants’ copyrights, patents or other intellectual property rights in the winning application (“Winning App”) to reproduce, distribute, display, and create derivative works from the Winning App and also to make, have made, use, sell, offer for sale, and import products that would otherwise infringe the Winning App. Except as encompassed in the concept of “have made”, this license will not include the right to grant further licenses or sub-licenses.
 
-Once the Winning App is verified by the judges and the license is agreed, the Promoter will award the Prize to the winning Participant or team of Participants. The description and proof of concept of the Winning App, but not the source code, will be published on the Site along with the names of the Participant or team of Participants which won the Prize.
+Once the Winning App is verified by the judges and the license is agreed (and if deemed appropriate by the Promoter each Participant has assigned all intellectual property rights in and to the Winning App to the Promoter), the Promoter will award the Prize to the winning Participant or team of Participants. The description and proof of concept of the Winning App, but not the source code, will be published on the Site along with the names of the Participant or team of Participants which won the Prize.
+
+At any time, any Participant shall, at the request of the Promoter, execute or cause to be executed all documents and do or cause to be done all further acts and things as the Promoter may reasonably require to give full effect to these terms and conditions (including for the avoidance of doubt any intellectual property assignment required by the Promoter).
 
 ## Award of Competition Prize
 The Prize is £100,000 (GBP) delivered by digital transfer, to be given to the winning Participant or team of Participants, and shared among them, and an option for each Participant to participate in a paid summer internship with the Promoter (terms, salary and dates of internship to be agreed).
