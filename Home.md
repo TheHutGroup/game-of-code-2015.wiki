@@ -35,7 +35,7 @@ The secondary round of judging will then take place.
 **30th March 2016**: Public vote starts    
 **10th April 2016**: Public vote ends    
 **11th April 2016**: Top teams from public vote are shortlisted to be reviewed by the panel of judges    
-**Late April 2016**: Shortlisted teams are invited to the Grand final in London and a winner announced    
+**May 2016**: Shortlisted teams are invited to the Grand final in London and a winner announced    
     
 
 ### REGISTRATION:
