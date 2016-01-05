@@ -1,6 +1,6 @@
 ## In a Nutshell
 
-* The Competition will open on 10th November 2015 and close on 1st April 2016 (“the Competition”)
+* The Competition will open on 2nd December 2015 and close on 1st April 2016 (“the Competition”)
 * The Competition is open anyone aged 18 or over who is domiciled in the United Kingdom (excluding Northern Ireland) for the duration the Competition
 * You have to register to enter
 * You must register as a team. The team can consist of between 1 and 5 people
