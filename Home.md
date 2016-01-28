@@ -16,7 +16,7 @@ You can enter as an individual or as part of a team of up to five (just make sur
 ### THE DELIVERABLES:
 The competition works in three phases:
 
-1) Submit your idea to The Hut Group panel by forking this Github repo, completing the presentation template and committing back to your fork before 31st January 2016. You can find the presentation template in this Github repo.
+1) Submit your idea to The Hut Group panel by forking this Github repo, completing the presentation template and committing back to your fork before 31st January 2016 **(EDIT: Entries extended to 14th February 2016)**. You can find the presentation template in this Github repo.
 
 The initial judging process will then take place.
 
@@ -29,7 +29,7 @@ The secondary round of judging will then take place.
 ### KEY DATES:
 
 **2nd December 2015**: Game of Code open for first round entries    
-**31st January 2016**: Closing date for first round of entries    
+**31st January 2016**: Closing date for first round of entries (EDIT: Entries extended to **14th February 2016**)    
 **15th February 2016**: Successful teams notified to build app    
 **27th March 2016**: Closing date for second round entries    
 **30th March 2016**: Public vote starts    
